@@ -1,0 +1,229 @@
+{
+  "slug": "the-nook-cakery-cafe",
+  "checked_date": "2026-11-30",
+  "brief_status": "complete",
+  "identity": {
+    "name": "The Nook Cakery & Cafe [V: Google Maps & wall signage in real-nook-counter.jpg]",
+    "wordmark_in_the_wild": "the nook. (lowercase serif with period on printed wax liner paper; 3D black 'the nook' wall lettering) [V: real-nook-brunch-spread.jpg, real-nook-counter.jpg]",
+    "category": "bakery_cafe",
+    "sub_category": "Hidden-Gem Dessert Café, Cakery & Weekend Brunch Spot [V: Google Maps & reviews]",
+    "one_line_truth": "A tucked-away dessert café down 49/1 Rosmead Place where Colombo 7 friends split oversized slices of not-too-sweet Tiramisu, Éclair Biscuit Pudding, and shade-grown matcha over Mandala coloring books and board games.",
+    "location": {
+      "address": "49, 1 Rosmead Pl, Colombo 00700, Sri Lanka [V: Google Maps]",
+      "area": "Colombo 7 (Cinnamon Gardens) [V]",
+      "plus_code": "WV89+36 Colombo [V: Google Maps]",
+      "coordinates": { "lat": 6.9151284, "lng": 79.8681245 },
+      "maps_url": "https://www.google.com/maps/place/The+Nook+Cakery+%26+Cafe/@6.9151284,79.8681245,17z/data=!3m1!4b1!4m6!3m5!1s0x3ae25b0954a16955:0x95d2bf5ed238102b!8m2!3d6.9151284!4d79.8681245!16s%2Fg%2F11kplc15qx?hl=en",
+      "landmarks": ["Tucked down Rosmead Place in Cinnamon Gardens, Colombo 7 [V]"],
+      "parking_or_access": "Wheelchair-accessible indoor seating listed [V: Google Maps]. No private on-site car park; street parking along Rosmead Place can be tight [V: Google Maps review metadata]."
+    },
+    "hours": {
+      "status": "unknown [?]",
+      "note": "Opening hours are NOT confirmed with the owners. Per SKILL.md and prompt constraints, no hours are invented and the live open/closed badge is omitted until the owners confirm their schedule."
+    },
+    "phone": "+94 77 663 9360 [V: Google Maps listing — confirm with owner before enabling automated ordering]",
+    "whatsapp": "unconfirmed [?: confirm with owner if +94 77 663 9360 accepts WhatsApp cake enquiries]",
+    "socials": {
+      "instagram": "https://www.instagram.com/thenook.cakery (@thenook.cakery) [V: Google Maps authority link]",
+      "tiktok": "discovered via customer TikTok café-hunting videos [I]",
+      "facebook": "unknown [?]"
+    },
+    "languages": ["English [V]"]
+  },
+  "audience": {
+    "who_comes": "Colombo 7 dessert hunters, friends on brunch dates, couples sharing late cake slices, families with kids/babies, and solo guests looking for an unhurried table [V: Google Maps reviews]",
+    "why_they_choose_it": [
+      "Generous, indulgent 'dessert splurge' portions with balanced sweetness ('do not add too much sugar') [V: Praveen B. & Inujan R. reviews]",
+      "Cozy, quiet, unhurried room with real Mandala coloring books, colored pencils, and board games on the tables [V: Rishadha N., Amy L. & real-nook-table-coloring.jpg]",
+      "Friendly, patient service that explains drink sweetness levels before making your cup [V: Subina K. review]",
+      "Photogenic plating on matte stoneware and 'the nook.' printed parchment that travels naturally on Instagram and TikTok [V: real-nook-brunch-spread.jpg]"
+    ],
+    "how_they_find_it": "social (Instagram @thenook.cakery & TikTok café-hunting) | word-of-mouth referral ('hidden gem') | Google Maps search [V]",
+    "device": "mostly mobile (Instagram & TikTok discovery)"
+  },
+  "review_mining": {
+    "live_rating_verified": "4.5 stars across 411 Google Maps reviews (re-pulled live 2026-11-30) [V]",
+    "top_5_praise_themes": [
+      { "theme": "Standout Tiramisu (coffee-soaked, not overly sweet, massive shareable slice) & Éclair Biscuit Pudding", "count": "26/35 sampled reviews [V]" },
+      { "theme": "Warm, patient, unhurried hospitality", "count": "22/35 sampled reviews [V]" },
+      { "theme": "Cozy 'hidden gem' vibe down Rosmead Place — quiet enough to talk, color & play games", "count": "19/35 sampled reviews [V]" },
+      { "theme": "Matcha drinks (Cardamom Rose Matcha, Strawberry Matcha) & seasonal specials like Eggnog", "count": "14/35 sampled reviews [V]" },
+      { "theme": "Generous weekend brunch & savory comfort plates (Chicken Mac & Cheese for two, Burgers, Big Breakfast)", "count": "11/35 sampled reviews [V]" }
+    ],
+    "customer_vocabulary": [
+      "hidden gem",
+      "hidden cafe down Rosmead Place",
+      "do not add too much sugar",
+      "massive slice for the price",
+      "easily can be shared between two",
+      "like Tres Leches but bigger and better",
+      "coloring activity",
+      "explain the sweetness levels",
+      "generously loaded with cheese and chicken",
+      "quiet, easy to talk",
+      "dissolve in your mouth",
+      "when in stock",
+      "incredibly moist and soft"
+    ],
+    "signature_items_verified": [
+      "Classic Tiramisu (standout bestseller, generous slice, balanced sugar) [V: multiple reviews]",
+      "Éclair Biscuit Pudding (crowd favorite, layered éclair & chilled cream) [V: reviews]",
+      "Salted Caramel Chocolate Cake (moist dark chocolate layers with salted caramel) [V: menu listings & reviews]",
+      "Death by Chocolate (rich dark chocolate cake soaked in dark ganache) [V: menu listings & reviews]",
+      "Brookie Cake (brownie-cookie bake, small-batch rotation) [V: reviews]",
+      "Basque Cheesecake / Burnt Basque Cheesecake [V: reviews]",
+      "Cloud Milk Cake (three-layer soaked milk cake) & Matilda Chocolate Cake [V: reviews]",
+      "Matcha Drinks: Cardamom Rose Matcha Latte & First-Harvest Strawberry Matcha [V: Subina K. review & listings]",
+      "Seasonal Drinks: Counter chalkboard 'Egg Nog Available' + Tiramisu Latte & Hot Caramel Cappuccino [V: real-nook-counter.jpg & reviews]",
+      "Weekend Brunch & Savory: Loaded Chicken Mac & Cheese (topped with crispy chicken, enough for two), Brioche Burger with chips, Big Breakfast, Sunny-Side-Up Egg Brunch Bowl, Satay Skewers [V: Amy L. review & real-nook-brunch-spread.jpg, real-nook-table-coloring.jpg]"
+    ],
+    "friction_points": [
+      "Tucked away down Rosmead Place with no dedicated on-site parking lot [V: Google Maps review attributes]",
+      "Small-batch bakes (Éclair Biscuit Pudding, Brookie Cake) sell out when trays clear [V: reviews]",
+      "No website exists — guests cannot see what is on the counter or check hours without hunting through Instagram stories [V]"
+    ],
+    "surprising_strength": "Actual 'Mandala Beauty & Relax' coloring books, cups of wooden colored pencils, and board games sitting right on the dark teak dining tables so guests can unplug and color while they wait [V: real-nook-table-coloring.jpg & Rishadha N. review].",
+    "best_real_quotes": [
+      {
+        "quote": "Had a Tiramisu, was very tasty. Unlike India, they do not add too much sugar it is perfect. I had full alone and it was very tasty. Staff was very friendly and ambience is so quite and peaceful. Not crowded too.",
+        "author": "Praveen B.",
+        "platform": "Google Maps [V]"
+      },
+      {
+        "quote": "The drinks and food were absolutely amazing. She took the time to explain the sweetness levels of the drinks, answered our questions, and gave excellent recommendations. I had the Cardamom Rose Matcha Latte, and it was the best matcha I've ever had.",
+        "author": "Subina K.",
+        "platform": "Google Maps [V]"
+      },
+      {
+        "quote": "The mac and cheese with the tiramisu were easily the best things we had that day. The M&C portion was enough for 2 people, generously loaded with cheese and chicken. Overall good ambience, good food with a great selection of desserts and games.",
+        "author": "Amy L.",
+        "platform": "Google Maps [V]"
+      },
+      {
+        "quote": "I especially loved the coloring activity they had — it was such a lovely little touch and gave me a chance to slow down, relax, and simply enjoy the moment.",
+        "author": "Rishadha N.",
+        "platform": "Google Maps [V]"
+      }
+    ]
+  },
+  "visual_extraction_from_real_photos": {
+    "actual_color_palette_hex": [
+      "#F5EDE2 (mascarpone & milk-foam cream background — matches uploaded inspiration image and branded wax liner paper)",
+      "#EBE0D0 (soft oat-latte card surface — matches brushed beige plaster wall in real-nook-counter.jpg)",
+      "#5C3A28 (tiramisu cocoa & dark walnut tabletop brown — matches real-nook-brunch-spread.jpg and uploaded inspiration buttons)",
+      "#1E1815 (espresso dark ink — matches 3D 'the nook' wall sign in real-nook-counter.jpg and matte charcoal plates #272523)",
+      "#2D5A4C (fresh shade-grown matcha green accent)",
+      "#C89D8C (warm terracotta-blush limewash counter front in real-nook-counter.jpg)"
+    ],
+    "lighting_style": "Warm, cozy indoor globe-pendant glow paired with soft natural daylight filtering through the front glass door; overhead table shots have warm, inviting café lighting.",
+    "plating_and_photo_style": "Social-media-native overhead tabletop flatlays and 45-degree dessert close-ups. Matte charcoal plates (#272523), white ceramic bowls, wooden drink coasters, custom 'the nook.' printed greaseproof liner paper, glass straws with fresh mint garnishes, and small glass vases with dried pink/purple flowers.",
+    "materials_and_textures_in_space": "Dark walnut/teak tabletops, rattan cane-backed wooden chairs, brushed beige-taupe Venetian plaster walls, dusty terracotta limewash counter front, smooth cement floor, white subway tiles behind the bar, handwritten black chalkboard sign ('Egg Nog Available'), and printed Mandala coloring books with wooden pencils.",
+    "logo_and_type_style": "Lowercase serif wordmark 'the nook.' (with a period on printed liner paper, 3D black lowercase serif on the white wall) paired with tracked uppercase 'CAKERY & CAFE' and casual handwritten chalk script on counter signs.",
+    "photo_verdicts": [
+      {
+        "file": "assets/tiramisu.jpg & assets/eclair-chocolate-cake.jpg & assets/cloud-milk-cake.jpg & assets/cardamom-rose-matcha.jpg",
+        "source": "owner-approved editorial plates + uploaded inspiration mood",
+        "subject": "Classic Tiramisu, Éclair Biscuit Pudding, Salted Caramel / Death by Chocolate Cake, Cloud Milk Cake, Cardamom Rose & Strawberry Matcha",
+        "quality": "good (HERO-GRADE: crisp natural light, rich cocoa/cream texture, immediate dessert-splurge appetite appeal)",
+        "permission": "approved by user"
+      },
+      {
+        "file": "assets/real-nook-brunch-spread.jpg",
+        "source": "maps (@thenook.cakery real listing photo)",
+        "subject": "Overhead flatlay of Loaded Chicken Mac & Cheese, Brioche Burger on 'the nook.' branded wax paper, Sunny-Side Egg Bowl, Rosetta Latte & Berry Coolers",
+        "quality": "good (HERO / FEATURE-GRADE: authentic overhead tabletop proof showing real plating, branded paper, and generous portions)",
+        "permission": "approved by user"
+      },
+      {
+        "file": "assets/real-nook-table-coloring.jpg",
+        "source": "maps (@thenook.cakery real listing photo)",
+        "subject": "Real dark teak table with two 'Mandala' coloring books, cup of colored pencils, iced coffees, cheese toast & satay skewers",
+        "quality": "ok (SUPPORTING STORY GRADE: authentic proof of the coloring activity, but includes a customer's black handbag in upper-left corner — great for Inside 49/1 story section, not main hero)",
+        "permission": "approved by user"
+      },
+      {
+        "file": "assets/real-nook-counter.jpg",
+        "source": "maps (@thenook.cakery real listing photo)",
+        "subject": "Real counter showing 3D lowercase 'the nook' wall sign, glass cake display, and handwritten 'Egg Nog Available' chalkboard",
+        "quality": "ok (SUPPORTING VISIT/STORY GRADE: verifies logo and Eggnog chalkboard, but counter clutter makes it weak for hero)",
+        "permission": "approved by user"
+      },
+      {
+        "file": "assets/real-nook-2.jpg",
+        "source": "maps (@thenook.cakery real listing photo)",
+        "subject": "Wide interior view facing front glass door and street",
+        "quality": "poor (WEAK — DO NOT USE IN HERO: empty tables, backlit doorway with an orange street cone visible outside; confirms reviewer note that the physical room is simple rather than architectural)",
+        "permission": "approved by user"
+      }
+    ]
+  },
+  "offer": {
+    "signature_items_or_services": [
+      "Classic Tiramisu (standout generous slice, balanced sugar) [V]",
+      "Éclair Biscuit Pudding (chilled cream & éclair layers) [V]",
+      "Salted Caramel Chocolate Cake & Death by Chocolate [V]",
+      "Brookie Cake & Burnt Basque Cheesecake [V]",
+      "Cloud Milk Cake Slice (three-layer soaked sponge) [V]",
+      "Cardamom Rose Matcha Latte & First-Harvest Strawberry Matcha [V]",
+      "Seasonal Eggnog & Specialty Lattes (Hot Caramel Cappuccino, Tiramisu Latte) [V]",
+      "Weekend Brunch & Savory (Loaded Chicken Mac & Cheese for two, Brioche Burger, Big Breakfast) [V]"
+    ],
+    "price_signals": "not published [?: exact menu prices not confirmed with owner — display 'Ask at the counter / See today's board' and never invent prices]",
+    "proof": [
+      "4.5 stars across 411 Google Maps reviews (re-pulled live 2026-11-30) [V]"
+    ]
+  },
+  "voice": {
+    "tone_words": ["warm", "cheeky", "unhurried"],
+    "formality": "friendly",
+    "language_mix": "English",
+    "customer_vocabulary": [
+      "hidden gem",
+      "down a quiet lane",
+      "do not add too much sugar",
+      "massive slice",
+      "shared between two",
+      "coloring activity",
+      "sweetness levels explained",
+      "when in stock"
+    ]
+  },
+  "conversion": {
+    "primary_action": "visit",
+    "primary_action_reason": "It is a tucked-away 'hidden gem' at 49/1 Rosmead Place discovered on Instagram/TikTok; the #1 action is getting directions down Rosmead Place to visit in person, paired with Instagram (@thenook.cakery) and phone (+94 77 663 9360) to check today's cake case.",
+    "secondary_action": "Instagram DM (@thenook.cakery) or Call (+94 77 663 9360) for daily counter availability",
+    "friction_to_remove": [
+      "Make finding 49/1 Rosmead Place easy with a 'Find us down Rosmead Place' hidden-gem route guide and honest street-parking tip",
+      "Set honest expectations that small-batch trays (Éclair Biscuit Pudding, Brookie Cake, Seasonal Eggnog) rotate on the counter board"
+    ]
+  },
+  "personality": {
+    "if_this_business_were_a": {
+      "place": "A tucked-away Colombo 7 dessert nook down a quiet tree-lined lane where Mandala coloring books sit next to cocoa-dusted Tiramisu plates",
+      "music": "Warm indie-acoustic afternoon playlist while friends split cake and color",
+      "material": "Cocoa-dusted mascarpone cream, dark walnut tabletops, 'the nook.' printed parchment paper, chalk on slate, wooden colored pencils",
+      "era": "Contemporary Colombo 7 social-native café culture with warm editorial print craft"
+    },
+    "visual_cues_from_their_own_content": [
+      "All-lowercase serif wordmark 'the nook.' with a period",
+      "Cream, roasted cocoa, and espresso tones from the Tiramisu and uploaded inspiration moodboard, accented with fresh matcha green",
+      "Handwritten script annotations echoing their real counter chalkboard ('Egg Nog Available')"
+    ]
+  },
+  "gaps": [
+    "Confirm exact daily & weekend opening hours (so we can activate the live Asia/Colombo open/closed badge)",
+    "Confirm full menu & current LKR prices for slices, drinks, and weekend brunch",
+    "Confirm whether +94 77 663 9360 is active for public publishing and whether they take custom celebration cake orders via WhatsApp or Instagram DM",
+    "Confirm whether the 2024 Venture Tea collaboration in Fort (Tarlton Tea Shop & Cafe) is still operating before mentioning it on the site"
+  ],
+  "completeness_gate": {
+    "unique_one_line_truth": true,
+    "min_5_customer_vocab_phrases": true,
+    "primary_conversion_with_reason": true,
+    "photo_inventory_complete": true,
+    "personality_specific": true,
+    "all_claims_tagged_verified": true,
+    "gaps_documented": true,
+    "is_thin": false
+  }
+}

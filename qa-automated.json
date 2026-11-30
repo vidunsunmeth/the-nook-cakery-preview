@@ -1,0 +1,126 @@
+{
+  "slug": "the-nook-cakery-cafe",
+  "pagesChecked": [
+    "index.html",
+    "menu.html",
+    "story.html",
+    "visit.html"
+  ],
+  "hasReducedMotion": true,
+  "consoleErrors": [],
+  "hardFails": [],
+  "warnings": [],
+  "pageResults": {
+    "index.html": {
+      "390": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 4,
+        "waCount": 1
+      },
+      "768": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 4,
+        "waCount": 1
+      },
+      "1440": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 4,
+        "waCount": 1
+      }
+    },
+    "menu.html": {
+      "390": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 3,
+        "waCount": 1
+      },
+      "768": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 3,
+        "waCount": 1
+      },
+      "1440": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 3,
+        "waCount": 1
+      }
+    },
+    "story.html": {
+      "390": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 3,
+        "waCount": 1
+      },
+      "768": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 3,
+        "waCount": 1
+      },
+      "1440": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 3,
+        "waCount": 1
+      }
+    },
+    "visit.html": {
+      "390": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 6,
+        "waCount": 1
+      },
+      "768": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 6,
+        "waCount": 1
+      },
+      "1440": {
+        "overflowX": false,
+        "h1Count": 1,
+        "primaryCtaAboveFold": true,
+        "telCount": 6,
+        "waCount": 1
+      }
+    }
+  },
+  "screenshots": [
+    "qa-shots\\preloader-390.png",
+    "qa-shots\\index-390-fold.png",
+    "qa-shots\\index-390-full.png",
+    "qa-shots\\index-768-fold.png",
+    "qa-shots\\index-768-full.png",
+    "qa-shots\\preloader-1440.png",
+    "qa-shots\\index-1440-fold.png",
+    "qa-shots\\index-1440-full.png",
+    "qa-shots\\menu-390-full.png",
+    "qa-shots\\menu-768-full.png",
+    "qa-shots\\menu-1440-full.png",
+    "qa-shots\\story-390-full.png",
+    "qa-shots\\story-768-full.png",
+    "qa-shots\\story-1440-full.png",
+    "qa-shots\\visit-390-full.png",
+    "qa-shots\\visit-768-full.png",
+    "qa-shots\\visit-1440-full.png"
+  ]
+}

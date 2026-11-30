@@ -1,0 +1,62 @@
+/* Generated Design Tokens — Archetype A1: Editorial Warm (Tiramisu Cream & Cocoa + Matcha Accent + Apple Tactile UI) */
+:root {
+  /* Core Palette (Extracted from Real Photos + Uploaded Reference Moodboard) */
+  --bg: #F5EDE2;                 /* Mascarpone & oat-milk cream canvas */
+  --bg-pure: #FAF6F0;            /* Warm alabaster card surface */
+  --surface: #EBE0D0;            /* Brushed beige plaster (from real-nook-counter.jpg wall) */
+  --surface-elevated: #FFFFFF;
+  --surface-glass: rgba(250, 246, 240, 0.80);
+  --surface-contrast: #1E1815;   /* Deep espresso ink (from 3D 'the nook' wall sign & charcoal plates) */
+
+  /* Contrast-Verified Text (>= 6.1:1 WCAG AA across all surfaces) */
+  --ink: #1E1815;                /* 15.1:1 on --bg */
+  --ink-on-dark: #F5EDE2;
+  --muted: #594A3F;              /* 7.1:1 on --bg, 6.1:1 on --surface */
+  --muted-on-dark: #D0C4B4;
+
+  /* Brand Accents */
+  --accent: #5C3A28;             /* Tiramisu Roasted Cocoa pill accent (8.8:1 with #FAF6F0) */
+  --accent-hover: #472B1D;
+  --accent-soft: #EADCD2;
+  --accent-matcha: #2D5A4C;      /* First-Harvest Shade-Grown Matcha fresh accent (7.0:1 with #FAF6F0) */
+  --accent-matcha-soft: #DCEAE4;
+  --accent-blush: #C89D8C;       /* Dusty terracotta limewash counter front from real-nook-counter.jpg */
+
+  /* Hairlines & Apple-Grade Ambient Elevation */
+  --rule: rgba(30, 24, 21, 0.10);
+  --rule-strong: rgba(30, 24, 21, 0.20);
+  --rule-on-dark: rgba(245, 237, 226, 0.14);
+  --shadow-card: 0 1px 2px rgba(30, 24, 21, 0.04), 0 14px 34px -10px rgba(30, 24, 21, 0.08);
+  --shadow-float: 0 4px 14px rgba(30, 24, 21, 0.07), 0 26px 52px -14px rgba(30, 24, 21, 0.15);
+
+  /* Typography (Warm Serif + Clean Sans + Handwritten Chalk/Script Touch) */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  /* Optical Fluid Type Scale */
+  --step-eyebrow: 0.75rem;
+  --step-script: clamp(1.35rem, 2.2vw, 1.7rem);
+  --step-small: 0.875rem;
+  --step-body: 1rem;
+  --step-lead: clamp(1.05rem, 1.25vw, 1.18rem);
+  --step-h3: clamp(1.2rem, 1.85vw, 1.46rem);
+  --step-h2: clamp(1.85rem, 3.5vw, 2.9rem);
+  --step-h1: clamp(2.35rem, 5vw, 4.25rem);
+
+  /* Layout & Radii */
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2.75rem);
+  --section-py: clamp(3.75rem, 7vw, 6.25rem);
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --radius-arch: 220px 220px 22px 22px;
+
+  /* Motion Curves */
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 200ms;
+  --dur-med: 520ms;
+  --dur-curtain: 760ms;
+}

@@ -1,0 +1,3 @@
+# Concept preview mode: disallow indexing until owner approves custom domain launch
+User-agent: *
+Disallow: /
